@@ -79,3 +79,10 @@ public class MethodsExample {
 	}
 
 }
+
+
+// public - Access data from any where
+// private - only with in the class (variables & Methods)
+// default - Here it is restricted to  same package (we cannot use variables ; methods outside the package)
+// protected - Here it is restricted & same package; but you can call all the properties in other package through inheritance
+
