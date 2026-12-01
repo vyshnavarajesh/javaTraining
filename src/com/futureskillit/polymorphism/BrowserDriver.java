@@ -43,7 +43,11 @@ public class BrowserDriver { // super class or parent class;
 		System.out.println(a+b+c);
 	}
 	
-	void sum(int a, int b, int c,int d) {
+	void sum(int a, int b, int c,int d) { // sum(int a, int b, int c,long d) ; // sum(int a, int b, long c,int d) 
+		System.out.println(a+b+c+d);
+	}
+	
+	public void sum(int a, int b, int c,long d) { // sum(int a, int b, int c,long d) ; // sum(int a, int b, long c,int d) 
 		System.out.println(a+b+c+d);
 	}
 
