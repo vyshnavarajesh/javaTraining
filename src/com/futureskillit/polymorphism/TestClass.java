@@ -14,7 +14,6 @@ public class TestClass {
 		System.out.println("Class Three");
 	}
 
-
 	public static void main(String[] args) {
 		
 		ClassThree c1 = new ClassThree();
