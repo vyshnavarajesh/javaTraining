@@ -31,11 +31,12 @@ public class ExceptionsExample1 {
 		String s = null;
 		System.out.println(s.length());
 		*/
-	/*	
-		int a = 100;
-		int res = a/0;
-		System.out.println("Result of div : "+ res);
-	*/
+		
+		/*	
+			int a = 100;
+			int res = a/0;
+			System.out.println("Result of div : "+ res);
+		*/
 		
 		int[] b = {10,20,30,40};
 		System.out.println(b[5]);
