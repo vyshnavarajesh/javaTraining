@@ -27,6 +27,7 @@ public class ArrayListExample {
 		alOne.add(null);
 		alOne.add(null);
 		alOne.add(10.123f); // index =7
+
 		
 		System.out.println("Intial data in ArrayList : "+ alOne);
 		System.out.println("Intial data in ArrayList : "+ alOne.size()); //gives us length /size of an arrayList
@@ -123,6 +124,10 @@ public class ArrayListExample {
 		
 		Collections.sort(alTwo);
 		System.out.println("values in alTwo post collections.sort() : " + alTwo); // sorting string data
+		
+		ArrayList<Object> al = (ArrayList<Object>) alTwo.clone();
+		System.out.println("Cloned copy : " + al);
+		
 	}
 
 }
