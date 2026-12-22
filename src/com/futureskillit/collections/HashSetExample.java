@@ -11,6 +11,7 @@ public class HashSetExample {
 	public static void main(String[] args) {
 		// Set will not allow duplicate value insertions
 		// Set will not support index; store the data using Hashing
+		// It is a technique to store & retrieve the data
 		
 		HashSet<Object> setOne = new HashSet<Object>();
 		HashSet<String> setTwo = new HashSet<String>();
