@@ -128,6 +128,11 @@ public class ArrayListExample {
 		ArrayList<Object> al = (ArrayList<Object>) alTwo.clone();
 		System.out.println("Cloned copy : " + al);
 		
+		//Converting ArrayList to Synchronized
+		ArrayList<String> alExample = new ArrayList<String>();
+		Collections.synchronizedList(alExample);
+	
+		
 	}
 
 }
@@ -143,6 +148,7 @@ public class ArrayListExample {
 // New Data can be added at Last position
 // To read the data from Arraylist we use for loop; advance for-loop ; iterator
 // java.util package
+//ArrayList is non-synchronized
 
 
 
