@@ -1,0 +1,138 @@
+
+
+Java Interview Questions :
+
+
+1. What are the fundamental object oriented programming principles?
+Ans :a) Inheritance
+b) Abstraction
+c) Polymorphism
+d) Encapsulation
+
+2. What is inheritance in Java & explain different types ?
+Anas. Through inheritance, one class can inherit the properties of another class. The class from which properties are inherited is called super class and the class to which properties are inherited is called sub class.
+
+There are 5 types of inheritance.
+
+a) Single Inheritance : One class is extended by only one class.
+b) Multilevel Inheritance : One class is extended by a class and that class in turn is extended by another class thus forming a chain of inheritance.
+c) Hierarchical Inheritance : One class is extended by many classes.
+d) Hybrid Inheritance : It is a combination of above types of inheritance.
+e) Multiple Inheritance : One class extends more than one classes. (To avoid ambiguity, complexity and confusion, Java does not supports multiple inheritance.)
+For example, if Class C extends Class A and Class B which have a method with same name, then Class C will have two methods with same name. This causes ambiguity and confusion for which method to use. 
+
+3. What is the parent class of all classes in Java?
+Ans. java.lang.Object class; here only classes in Java are inherited from java.lang.Object class. Interfaces in Java are not inherited from java.lang.Object class
+
+4. How to restrict a member of a class from inheriting to it’s sub classes?
+Ans. By declaring members as private, private members are not inherited to sub classes.
+
+5. Can sub-class inherit constructors & Initializer blocks
+Ans. No. But, they are executed while instantiating a sub class.
+
+6. What is the difference between super() and this()?
+Ans. super() : It is a calling statement to super class constructor.
+this() : It is a calling statement to same class constructor.
+
+7. What are the differences between static initializers and instance initializers?
+a. Static initializers are executed when a class is loaded into the memory, wheras Instance initializers are executed each time a new object to the class is created.
+b. Static initializers are mainly used to initialize static members or class members of the class, where as	Instance initializers are used to initialize non-static members or instance members of a class.
+
+8. Can we call sub class constructor from a super class constructor? Ans : No
+
+9. Does constructors have return type? Ans : No
+
+10. Can we have private constructor ? 
+Ans : Yes, to restrict the instantiation of a class. When a class needs to prevent other classes from creating it’s objects then private constructors are suitable for that
+
+11. Can we use this() and super() in a method? Ans : No
+
+12. What are the differences between static and non-static methods?
+Ans : Static method is common to all instances of a class & are stored in the class memory. Where as non-static methods are stored in the object memory. Each instance of a class will have their own copy of non-static methods.
+
+13. Can we overload main() method? Ans : Yes
+
+14. Can we declare main() method as private ? Ans : No
+
+15. Can we change the return type of a main() method?
+Ans :No, the return type of main() method must be void only.
+
+16. What are the different access modifiers in Java?
+Ans : a) private : private fields or methods or constructors are visible within the class in which they are defined. Private members of a class whether it is a field or method or constructor can not be accessed outside the class. Private members will not be inherited to sub class.
+b) protected : Protected members of a class are visible within the package but they can be inherited to sub classes outside the package.
+c) public : public members are visible everywhere.
+d) default or No-access modifiers : Members of a class which are defined with no access modifiers are visible within the package in which they are defined. Default members can be inherited to sub classes within package.
+
+
+17. What are non-access modifiers in Java?
+
+Ans : These are the modifiers which are used to achieve the functionalities other than the accessibility. For example,
+
+a) static : This modifier is used to specify whether a member is a class member or an instance member.
+b) final : A final keyword in java can be used with a class, with a variable and with a method. final keyword restricts the further modification.
+- final Class : We can’t create a subclass to the class or we can’t extend a class or we can’t modify a class which is declared as final.
+- final method : We can’t override a method or we can’t modify a method in the sub class which is declared as final in the super class.
+- The value of a final variable can not be changed in the whole execution once it got initialized.
+- Any class or any method can be either abstract or final but not both. abstract and final are totally opposite. Because, abstract class or abstract method must be implemented or modified in the sub classes but final does not allow this. This creates an ambiguity.
+- final method can be overloaded and that overloaded method can be overridden in the sub class
+- final variable can not be re-initialized but final variable can be used to initialize other variables.
+- When an array reference variable is declared as final, only variable itself is final but not the array elements.
+-  If the global variables are not initialized explicitly, they get default value at the time of object creation. But final global variables don’t get default value and they must be explicitly initialized at the time of object creation.
+
+
+
+c) abstract : Abstraction in java is used to define only ideas in one class so that the idea can be implemented by its sub classes according to their requirements.
+Abstraction in java is implemented using Abstract classes and interfaces.
+- Abstract classes and abstract methods are declared using ‘abstract‘ keyword. We can’t create objects to those classes which are declared as abstract. But, we can create objects to sub classes of abstract class, provided they must implement abstract methods.
+- The methods which are not implemented or which don’t have definitions must be declared with ‘abstract’ keyword and the class which contains it must be also declared as abstract.
+- It is not compulsory that abstract class must have abstract methods. It may or may not have abstract methods. But the class which has at least one abstract method must be declared as abstract.
+- We can’t create objects to abstract class even though it does not contain any abstract methods.
+- Abstract Class can be a combination of concrete and abstract methods.
+- Any class extending an abstract class must implement all abstract methods. If it does not implement, it must be declared as abstract.
+- Abstract methods can not be private. Because, abstract methods must be implemented somehow in the sub classes. If you declare them as private, then you can’t use them outside the class.
+- Abstract methods can not be static
+- abstract methods can not be private
+- 
+
+d) synchronized : 
+- Synchronization in java is a strategy or a method to avoid thread interference and hence protecting the data from inconsistency. synchronization is also one of the way to make code thread safe. Through synchronization, we can make the threads to execute particular method or block in sync not simultaneously. Only one thread can execute a method or a block which is declared as synchronized at any given time.
+
+- Whenever an object is created to any class, an object lock is created and is stored inside the object.
+- One object will have only one object lock associated with it.
+- Any thread wants to enter into synchronized methods or blocks of any object, they must acquire object lock associated with that object and release the lock after they are done with the execution.
+- The other threads which wants to enter into synchronized methods of that object have to wait until the currently executing thread releases the object lock.
+- To enter into static synchronized methods or blocks, threads have to acquire class lock associated with that class as static members are stored inside the class memory.
+
+a. You can use synchronized keyword only with methods but not with variables, constructors, static initializer and instance initializers.
+b. Constructors, Static initializer and instance initializer can’t be declared with synchronized keyword, but they can contain synchronized blocks.
+c. Both static and non-static methods can use synchronized keyword. For static methods, thread need class level lock and for non-static methods, thread need object level lock.
+d. A method can contain any number of synchronized blocks. This is like synchronizing multiple parts of a method.
+e. It is possible that both static synchronized and non-static synchronized methods can run simultaneously.
+
+
+
+18. What is interface in Java ?
+Ans : Interfaces in java are very much similar to abstract classes but interfaces contain only abstract methods. Abstract classes may contain both abstract methods as well as concrete methods. But interfaces must contain only abstract methods. Concrete methods are not allowed in interfaces
+
+- Interfaces are declared with keyword ‘interface‘ and interfaces are implemented by the class using ‘implements‘ keyword.
+- Interfaces should contain only abstract methods. Interfaces should not contain a single concrete method.
+- By default, Every field/variable of an interface is public, static and final. You can’t change the value of a field/variable once they are initialized. Because they are static and final. Therefore, sometimes fields are called as Constants
+- By default, All methods of an interface are public and abstract.
+- While implementing any interface methods inside a class, that method must be declared as public. Because, according to method overriding rule, you can’t reduce visibility of super class method
+
+
+19. Can a method or a class be final and abstract at the same time? Ans : No
+
+20. What is type casting? 
+Ans : When the data is converted from one data type to another data type, then it is called type casting. Type casting is nothing but changing the type of the data
+There are two types of casting.
+
+a) Primitive Casting : When the data is casted from one primitive type ( like int, float, double etc… ) to another primitive type, then it is called Primitive Casting.
+
+b) Derived Casting : When the data is casted from one derived type to another derived type, then it is called derived casting.
+
+
+21. What is polymorphism in Java?
+Ans : Polymorphism refers to any entity whether it is a method or a constructor or an operator which takes many forms or can be used for multiple tasks.
+
+22. 
